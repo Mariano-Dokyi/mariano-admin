@@ -1,0 +1,65 @@
+ .page{
+  background-color:rgb(237, 239, 243);
+ }
+ .report{
+  background-color: white;
+  padding: 40px;
+  padding-right: 15px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: black;
+  display: inline-block;
+  margin-bottom: 15px;
+  margin-right: 10px;
+  grid-template-columns: 100px auto;
+    }
+  .pending{
+    background-color: white;
+  padding: 40px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: black;
+  display: inline-block;
+  margin-bottom: 15px;
+  margin-right: 10px;
+  grid-template-columns: auto;
+    }
+  .progress{
+    background-color: white;
+  padding: 40px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: black;
+  display: inline-block;
+  margin-bottom: 15px;
+  margin-right: 10px;
+  grid-template-columns: auto;
+    }
+  .resolve{
+  background-color: white;
+  padding: 40px;
+  padding-right: 20px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: black;
+  display: inline-block;
+  margin-bottom: 15px;
+  margin-right: 10px;
+  grid-template-columns: auto;
+    }
+  .report_1{
+    padding-left: 30px;
+    margin-left: 180px;
+    }
+  .pending_1{
+    padding-left: 30px;
+    margin-left: 170px;
+    }
+   .progress_1{
+    padding-left: 30px;
+    margin-left: 160px;
+    }
+   .resolve_1{
+    padding-left: 30px;
+    margin-left: 170px;
+    }
